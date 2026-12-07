@@ -1,0 +1,773 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel csempeMod="MENU" id="T118" info="Adatlap és változásbejelentő lap a csoportos társasági adóalanyisággal kapcsolatos közös kérelem benyújtásához, illetve változásbejelentéshez" mainDocumentId="T118" major="1" minor="0" mukodesiMod="NORMAL" name="T118" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="T118 - Adatlap és változásbejelentő lap a csoportos társasági adóalanyisággal kapcsolatos közös kérelem benyújtásához, illetve változásbejelentéshez" webName="T118" webOnell="false">
+    <Form id="T118" name="T118" webDefaultLength="4" webInfo="T118 - Adatlap és változásbejelentő lap a csoportos társasági adóalanyisággal kapcsolatos közös kérelem benyújtásához, illetve változásbejelentéshez" webName="T118">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+            <ATTACHEMENT id="1" description="T118 csatolmány" required="0" min_count="0" max_count="0" file_extensions="PDF;ZIP;RAR;ARJ;ACE;GZIP;TAR;CAB;BMP;JPG;JPEG;GIF;TIF;PNG"/>
+        </Attachements>
+        <DynGroup chainId="120026">
+            <ButtonText name="add" value="900000"/>
+            <ButtonText name="remove" value="900001"/>
+        </DynGroup>
+        <DynamicStructure id="120024" maxCount="9999">
+            <PartIndex fgId="120024" index="0"/>
+        </DynamicStructure>
+        <DynamicStructure id="120017" maxCount="59994">
+            <PartIndex fgId="120017" index="0"/>
+        </DynamicStructure>
+        <FieldGroup defaultGroup="false" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120004" name="Csoportazonosító" wId="FG1">
+            <Fid>0A0001C001A</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I1">
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG1_G1_I1_IG1">
+                        <Field id="0A0001C001A" label="Csoportazonosító szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="csoportazonosító" webLength="3" wId="FG1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120005.html" fgroupType="NORMAL" id="120005" name="Benyújtás indoka" wId="FG2">
+            <Fid>0A0001C003A</Fid>
+            <Fid>0A0001C005A</Fid>
+            <Fid>0A0001C002A</Fid>
+            <Fid>0A0001C004A</Fid>
+            <Fid>0A0001C006A</Fid>
+            <Layout type="HORIZONTAL" wId="FG2_H1">
+                <Field id="0A0001C003A" label="Új kérelem" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="indok_újkérelem" webLength="4" wId="FG2_H1_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG2_H2">
+                <Field id="0A0001C005A" label="A csoportos társasági adóalany tagjainak csatlakozáshoz, kilépéshez, engedély visszavonásához kapcsolódó adatok, nyilatkozatok" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="indok_28pótlap" webLength="1" wId="FG2_H2_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG2_H3">
+                <Field id="0A0001C002A" label="Csoportképviselő személyében bekövetkezett változás" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="indok_képviselőváltozás" webLength="1" wId="FG2_H3_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG2_H4">
+                <Field id="0A0001C004A" label="Új pénzforgalmi számlaszám bejelentése" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="indok_újszámlaszám" webLength="1" wId="FG2_H4_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG2_H5">
+                <Field id="0A0001C006A" label="Devizában fizetéssel kapcsolatos bejelentés" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="indok_devizában_fizetés" webLength="1" wId="FG2_H5_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="2" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120006.html" fgroupType="NORMAL" id="120006" name="Csoporttagok által kijelölt csoportképviselő adatai" wId="FG3">
+            <Fid>0A0001C008A</Fid>
+            <Fid>0A0001C0004BA</Fid>
+            <Fid>0A0001C0004CA</Fid>
+            <Fid>0A0001C0004EA</Fid>
+            <Fid>0A0001C0004FA</Fid>
+            <Layout type="GROUP" wId="FG3_G1">
+                <Layout type="INLINE" wId="FG3_G1_I1">
+                    <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G1_I1_IGH1">
+                        <Field id="0A0001C008A" label="Új csoportos társasági adóalany létrehozására és csoportazonosító szám megállapítását kérem/a csoportképviselő törlését kérem" labelGrid="11" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="UT" webLength="1" wId="FG3_G1_I1_IGH1_F1" calculated="false" default="false" dynList="false" irids="6" mask="#" maxLength="1" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="10" type="INLINE_GROUP" wId="FG3_G1_I1_IG2">
+                        <Field id="0A0001C0004BA" label="A csoportképviselő teljes neve (elnevezése)" labelGrid="10" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[T118]B4" webLength="10" wId="FG3_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="200" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_G1_I1_IG3">
+                        <Field id="0A0001C0004CA" label="Adószáma" labelGrid="2" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[T118]C4" webLength="2" wId="FG3_G1_I1_IG3_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G1_I1_IGH4">
+                        <Field id="0A0001C0004EA" label="A csoporttagok képviseletét vállalom" labelGrid="5" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[T118]E4" webLength="1" wId="FG3_G1_I1_IGH4_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G1_I1_IGH5">
+                        <Field id="0A0001C0004FA" label="A csoporttagok képviseletét nem vállalom" labelGrid="5" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[T118]F4" webLength="1" wId="FG3_G1_I1_IGH5_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="3" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120008.html" fgroupType="NORMAL" id="120008" name="Csoporttagok által kijelölt új csoportképviselő adatai" wId="FG4">
+            <Fid>0A0001C0005AA</Fid>
+            <Fid>0A0001C0005BA</Fid>
+            <Fid>0A0001C0005CA</Fid>
+            <Fid>0A0001C0006AA</Fid>
+            <Layout type="GROUP" wId="FG4_G1">
+                <Layout type="INLINE" wId="FG4_G1_I1">
+                    <Layout fixGrid="false" grid="10" type="INLINE_GROUP" wId="FG4_G1_I1_IG1">
+                        <Field id="0A0001C0005AA" label="A csoportképviselő teljes neve (elnevezése)" labelGrid="10" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[T118]A5" webLength="10" wId="FG4_G1_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="200" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G1_I1_IG2">
+                        <Field id="0A0001C0005BA" label="Adószáma" labelGrid="2" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[T118]B5" webLength="2" wId="FG4_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG4_H2">
+                <Field id="0A0001C0005CA" label="A csoporttagok képviseletét vállalom" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[T118]C5" webLength="4" wId="FG4_H2_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG4_H3">
+                <Field id="0A0001C0006AA" label="A csoportképviselő személyében bekövetkezett változás időpontja" labelGrid="6" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[T118]A6" webLength="2" wId="FG4_H3_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="4" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120009.html" fgroupType="NORMAL" id="120009" name="Új csoportos társasági adóalanyiság kérelmezése" wId="FG5">
+            <Fid>0A0001C0007AA</Fid>
+            <Fid>0A0001C009A</Fid>
+            <Fid>0A0001C010A</Fid>
+            <Layout type="HORIZONTAL" wId="FG5_H1">
+                <Field id="0A0001C0007AA" label="Kérem a csoportos társasági adóalany létrehozásának engedélyezését és a csoportazonosító szám megállapítását" labelGrid="11" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[T118]A7" webLength="1" wId="FG5_H1_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+            <Layout grid="12" longLabel="false" type="VERTICAL" wId="FG5_V2">
+                <Field id="0A0001C009A" label="Jelen nyomtatványban megjelölt adózók meghatalmazzuk (név vagy meghatalmazott jogcíme (pl. ügyvéd, adótanácsadó stb.)), hogy a csoportos társasági adóalanyiság engedélyezéssel kapcsolatosan az adóhatóság előtt helyettünk és nevünkben teljes jogkörrel eljárjon" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="meghatalmazott_neve" webLength="12" wId="FG5_V2_F1" calculated="false" default="false" irids="8" maxLength="200" metaType="1"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG5_H3">
+                <Field id="0A0001C010A" label="A nevezett a meghatalmazást elfogadja" labelGrid="11" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="felhatalmazás" webLength="1" wId="FG5_H3_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="5" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120010.html" fgroupType="NORMAL" id="120010" name="Pénzforgalmi számlaszám megadása vagy módosítása" wId="FG6">
+            <Fid>0A0001C0008DA</Fid>
+            <Fid>0A0001C0008AA</Fid>
+            <Fid>0A0001C0008BA</Fid>
+            <Fid>0A0001C0008CA</Fid>
+            <Layout type="HORIZONTAL" wId="FG6_H1">
+                <Field id="0A0001C0008DA" label="Új pénzforgalmi számlaszám jelölése" labelGrid="6" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[T118]D8" webLength="1" wId="FG6_H1_F1" calculated="false" default="false" dynList="false" irids="6" maxLength="1" metaType="1" validation="true" valuesListIndex="3"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG6_H2">
+                <Field id="0A0001C0008AA" label="A csoportos társasági adóalany pénzforgalmi számlaszáma" labelGrid="6" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[T118]A8" webLength="4" wId="FG6_H2_F1" calculated="false" default="false" irids="3" mask="########-########-########" maxLength="26" metaType="1"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG6_H3">
+                <Field id="0A0001C0008BA" label="A számlát vezető pénzintézet neve" labelGrid="6" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[T118]B8" webLength="6" wId="FG6_H3_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG6_H4">
+                <Field id="0A0001C0008CA" label="Új pénzforgalmi számlaszám alkalmazásának kezdő dátuma" labelGrid="6" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[T118]C8" webLength="2" wId="FG6_H4_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="6" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120011.html" fgroupType="NORMAL" id="120011" name="Adóelőleg devizában történő megfizetése" wId="FG7">
+            <Fid>0A0001C0009BA</Fid>
+            <Fid>0A0001C0009CA</Fid>
+            <Layout type="HORIZONTAL" wId="FG7_H1">
+                <Field id="0A0001C0009BA" label="Társaságiadó-fizetési kötelezettségemnek devizában kívánok eleget tenni a bejelentést követő üzleti évem első napjától (újonnan alakuló csoport esetén a csoport megalakulásától)" labelGrid="11" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[T118]B9" webLength="1" wId="FG7_H1_F1" calculated="false" default="false" dynList="false" irids="6" maxLength="1" metaType="1" validation="true" valuesListIndex="4"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG7_H2">
+                <Field id="0A0001C0009CA" label="Választott devizanem" labelGrid="11" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[T118]C9" webLength="1" wId="FG7_H2_F1" calculated="false" default="false" dynList="false" irids="1" maxLength="3" metaType="1" validation="true" valuesListIndex="5"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="7" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120013.html" fgroupType="NORMAL" id="120013" name="Jogutódlással érintett csoporttag adatai" wId="FG8">
+            <Fid>0A0001C0010BA</Fid>
+            <Fid>0A0001C0010AA</Fid>
+            <Layout type="GROUP" wId="FG8_G1">
+                <Layout type="INLINE" wId="FG8_G1_I1">
+                    <Layout fixGrid="false" grid="10" type="INLINE_GROUP" wId="FG8_G1_I1_IG1">
+                        <Field id="0A0001C0010BA" label="Teljes neve (elnevezése)" labelGrid="10" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[T118]B10" webLength="10" wId="FG8_G1_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="200" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG8_G1_I1_IG2">
+                        <Field id="0A0001C0010AA" label="Adószáma" labelGrid="2" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[T118]A10" webLength="2" wId="FG8_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="8" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120014.html" fgroupType="NORMAL" id="120014" name="A csoport létrehozását engedélyező határozat visszavonása" wId="FG9">
+            <Fid>0A0001C0011AA</Fid>
+            <Fid>0A0001C0011BA</Fid>
+            <Layout type="HORIZONTAL" wId="FG9_H1">
+                <Field id="0A0001C0011AA" label="Kérem a csoportos társasági adóalany létrehozását engedélyező határozat visszavonását" labelGrid="6" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[T118]A11" webLength="1" wId="FG9_H1_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG9_H2">
+                <Field id="0A0001C0011BA" label="Az engedély visszavonásának oka" labelGrid="7" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[T118]B11" webLength="1" wId="FG9_H2_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="2"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="9" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="G_120015.html" fgroupType="NORMAL" id="120015" name="Az adatlapot benyújtó ügyintéző neve és telefonszáma" wId="FG10">
+            <Fid>0A0001C011A</Fid>
+            <Fid>0A0001C012A</Fid>
+            <Layout type="GROUP" wId="FG10_G1">
+                <Layout type="INLINE" wId="FG10_G1_I1">
+                    <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG10_G1_I1_IG1">
+                        <Field id="0A0001C011A" label="Ügyintéző neve" labelGrid="4" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="Ügyintéző_neve" webLength="8" wId="FG10_G1_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG10_G1_I1_IG2">
+                        <Field id="0A0001C012A" label="Telefonszáma" labelGrid="2" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="Ügyintéző_telefonszáma" webLength="4" wId="FG10_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120026" chainView="HORIZONTAL" defaultGroup="false" index="10" maxCount="9999" nextId="120018" toggleSwitch="true" type="DYNAMIC" webHelp="G_120017.html" fgroupType="NORMAL" id="120017" name="Jogutódok adatai" wId="FG11">
+            <Fid>0BXXXXC0001AA</Fid>
+            <Fid>0BXXXXC0001BA</Fid>
+            <Fid>0BXXXXC0001CA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG11_G1">
+                <Layout type="INLINE" wId="FG11_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG11_G1_I1_IG1">
+                        <Field id="0BXXXXC0001AA" label="Adószáma" labelGrid="2" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[A1]A1" webLength="2" wId="FG11_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="10" type="INLINE_GROUP" wId="FG11_G1_I1_IG2">
+                        <Field id="0BXXXXC0001BA" label="Elnevezése" labelGrid="10" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[A1]B1" webLength="10" wId="FG11_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG11_G1_I1_IG3">
+                        <Field id="0BXXXXC0001CA" label="Jogutódlás hatályának dátuma" labelGrid="4" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[A1]C1" webLength="2" wId="FG11_G1_I1_IG3_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120026" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120019" toggleSwitch="true" type="DYNAMIC" webHelp="G_120018.html" fgroupType="NORMAL" id="120018" name="Jogutódok adatai 2." wId="FG12">
+            <Fid>0BXXXXC0002AA</Fid>
+            <Fid>0BXXXXC0002BA</Fid>
+            <Fid>0BXXXXC0002CA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG12_V1">
+                <Field id="0BXXXXC0002AA" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[A1]A2" webLength="4" wId="FG12_V1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG12_V2">
+                <Field id="0BXXXXC0002BA" label="Elnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[A1]B2" webLength="4" wId="FG12_V2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG12_V3">
+                <Field id="0BXXXXC0002CA" label="Jogutódlás hatályának dátuma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[A1]C2" webLength="4" wId="FG12_V3_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120026" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120020" toggleSwitch="true" type="DYNAMIC" webHelp="G_120019.html" fgroupType="NORMAL" id="120019" name="Jogutódok adatai 3." wId="FG13">
+            <Fid>0BXXXXC0003AA</Fid>
+            <Fid>0BXXXXC0003BA</Fid>
+            <Fid>0BXXXXC0003CA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG13_V1">
+                <Field id="0BXXXXC0003AA" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[A1]A3" webLength="4" wId="FG13_V1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG13_V2">
+                <Field id="0BXXXXC0003BA" label="Elnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[A1]B3" webLength="4" wId="FG13_V2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG13_V3">
+                <Field id="0BXXXXC0003CA" label="Jogutódlás hatályának dátuma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[A1]C3" webLength="4" wId="FG13_V3_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120026" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120021" toggleSwitch="true" type="DYNAMIC" webHelp="G_120020.html" fgroupType="NORMAL" id="120020" name="Jogutódok adatai 4." wId="FG14">
+            <Fid>0BXXXXC0004AA</Fid>
+            <Fid>0BXXXXC0004BA</Fid>
+            <Fid>0BXXXXC0004CA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG14_V1">
+                <Field id="0BXXXXC0004AA" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[A1]A4" webLength="4" wId="FG14_V1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG14_V2">
+                <Field id="0BXXXXC0004BA" label="Elnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[A1]B4" webLength="4" wId="FG14_V2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG14_V3">
+                <Field id="0BXXXXC0004CA" label="Jogutódlás hatályának dátuma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[A1]C4" webLength="4" wId="FG14_V3_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120026" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120022" toggleSwitch="true" type="DYNAMIC" webHelp="G_120021.html" fgroupType="NORMAL" id="120021" name="Jogutódok adatai 5." wId="FG15">
+            <Fid>0BXXXXC0005AA</Fid>
+            <Fid>0BXXXXC0005BA</Fid>
+            <Fid>0BXXXXC0005CA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG15_V1">
+                <Field id="0BXXXXC0005AA" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[A1]A5" webLength="4" wId="FG15_V1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG15_V2">
+                <Field id="0BXXXXC0005BA" label="Elnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[A1]B5" webLength="4" wId="FG15_V2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG15_V3">
+                <Field id="0BXXXXC0005CA" label="Jogutódlás hatályának dátuma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[A1]C5" webLength="4" wId="FG15_V3_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120026" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120017" toggleSwitch="true" type="DYNAMIC" webHelp="G_120022.html" fgroupType="NORMAL" id="120022" name="Jogutódok adatai 6." wId="FG16">
+            <Fid>0BXXXXC0006AA</Fid>
+            <Fid>0BXXXXC0006BA</Fid>
+            <Fid>0BXXXXC0006CA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG16_V1">
+                <Field id="0BXXXXC0006AA" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[A1]A6" webLength="4" wId="FG16_V1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG16_V2">
+                <Field id="0BXXXXC0006BA" label="Elnevezése" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[A1]B6" webLength="4" wId="FG16_V2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG16_V3">
+                <Field id="0BXXXXC0006CA" label="Jogutódlás hatályának dátuma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[A1]C6" webLength="4" wId="FG16_V3_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120036" chainView="HORIZONTAL" defaultGroup="false" index="11" maxCount="9999" nextId="120024" toggleSwitch="true" type="DYNAMIC" fgroupType="NORMAL" id="120024" name="Csoportos társasági adóalany nyilatkozatai és adatai" wId="FG17">
+            <Fid>0CXXXXC001A</Fid>
+            <Fid>0CXXXXC002A</Fid>
+            <Fid>0CXXXXC003A</Fid>
+            <Fid>0CXXXXC004A</Fid>
+            <Fid>0CXXXXC005A</Fid>
+            <Fid>0CXXXXC006A</Fid>
+            <Fid>0CXXXXC007A</Fid>
+            <Fid>120040</Fid>
+            <Fid>0CXXXXC008A</Fid>
+            <Fid>0CXXXXC009A</Fid>
+            <Fid>0CXXXXC010A</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG17_V1">
+                <Field id="0CXXXXC001A" label="Csoportazonosító szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="P28_csoportazonosító" webLength="4" wId="FG17_V1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG17_H2">
+                <Field id="0CXXXXC002A" label="Kérem a működő csoportos társasági adóalanyhoz történő csatlakozás engedélyezését" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="P28_1újcsoporttag" webLength="1" wId="FG17_H2_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG17_H3">
+                <Field id="0CXXXXC003A" label="Tevékenységet év közben kezdő adózóként kérem a működő csoportos társasági adóalanyhoz történő  csatlakozás engedélyezését" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="P28_1évközben" webLength="1" wId="FG17_H3_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG17_H4">
+                <Field id="0CXXXXC004A" label="Kérem a működő csoportos társasági adóalanyhoz jogutódként történő csatlakozás engedélyezését" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="P28_1jogutód" webLength="1" wId="FG17_H4_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG17_H5">
+                <Field id="0CXXXXC005A" label="Kérem a csoportos társasági adóalanyból történő kilépés engedélyezését" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="P28_1kilép" webLength="1" wId="FG17_H5_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+            <Layout type="GROUP" wId="FG17_G6">
+                <Layout type="INLINE" wId="FG17_G6_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG17_G6_I1_IG1">
+                        <Field id="0CXXXXC006A" label="A kilépés oka" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="P28_kilépés_oka" webLength="2" wId="FG17_G6_I1_IG1_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="200" metaType="1" validation="true" valuesListIndex="6"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG17_G6_I1_IG2">
+                        <Field id="0CXXXXC007A" label="A kilépés időpontja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="P28_kilépés_ideje" webLength="2" wId="FG17_G6_I1_IG2_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG17_G7">
+                <Layout type="INLINE" wId="FG17_G7_I1">
+                    <Layout fixGrid="false" grid="12" type="INLINE_GROUP" wId="FG17_G7_I1_IG1">
+                        <Field id="120040" label="A csoporttag adatai" mandatory="false" readonly="false" searcher="false" style="text--size-16 text--bold" type="LABEL" webLength="12" wId="FG17_G7_I1_IG1_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="10" type="INLINE_GROUP" wId="FG17_G7_I1_IG2">
+                        <Field id="0CXXXXC008A" label="Teljes neve (elnevezése)" labelGrid="10" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="P28_név" webLength="10" wId="FG17_G7_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="200" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG17_G7_I1_IG3">
+                        <Field id="0CXXXXC009A" label="Adószáma" labelGrid="2" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="P28_adószám" webLength="2" wId="FG17_G7_I1_IG3_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="12" type="INLINE_GROUP_HORIZONTAL" wId="FG17_G7_I1_IGH4">
+                        <Field id="0CXXXXC010A" label="Hozzájárulok, hogy a csoportképviselő a csoportos társasági adóalany megszüntetése iránti kérelmet nyújtson be" labelGrid="10" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="P28_3" webLength="4" wId="FG17_G7_I1_IGH4_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <GuiLabel grid="12" id="120040" style="text--size-16 text--bold" label="A csoporttag adatai"/>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Languages>
+            <LanguageCode>HU</LanguageCode>
+            <Language default="true" value="HU">
+                <Text id="900000" value="Új jogutód hozzáadása"/>
+                <Text id="900001" value="Jogutód törlése"/>
+            </Language>
+        </Languages>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem id="120001" leaf="true" name="Azonosító adatok" parentId="ROOT_MENUITEM" pos="1" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120004</FieldGroupId>
+                    <FieldGroupId>120005</FieldGroupId>
+                </MenuItem>
+                <MenuItem id="120002" leaf="true" name="A csoportképviselőre vonatkozó adatok, nyilatkozatok" parentId="ROOT_MENUITEM" pos="2" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120006</FieldGroupId>
+                    <FieldGroupId>120008</FieldGroupId>
+                </MenuItem>
+                <MenuItem id="120003" leaf="true" name="Új csoportos társasági adóalanyiság kérelmezése" parentId="ROOT_MENUITEM" pos="3" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120009</FieldGroupId>
+                    <FieldGroupId>120010</FieldGroupId>
+                    <FieldGroupId>120011</FieldGroupId>
+                </MenuItem>
+                <MenuItem id="120012" leaf="true" name="Jogutódlással érintett csoporttag adatai" parentId="ROOT_MENUITEM" pos="4" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120013</FieldGroupId>
+                    <FieldGroupId>120014</FieldGroupId>
+                    <FieldGroupId>120015</FieldGroupId>
+                </MenuItem>
+                <MenuItem id="120016" leaf="true" name="Jogutódok adatai" parentId="ROOT_MENUITEM" pos="5" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120017</FieldGroupId>
+                </MenuItem>
+                <MenuItem id="120023" leaf="true" name="A csoportos társasági adóalany tagjainak csatlakozáshoz, kilépéshez, engedély visszavonásához kapcsolódó adatok, nyilatkozatok" parentId="ROOT_MENUITEM" pos="6" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120024</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+                <TileMenuItem id="120002"/>
+                <TileMenuItem id="120003"/>
+                <TileMenuItem id="120012"/>
+                <TileMenuItem id="120016"/>
+                <TileMenuItem id="120023"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="warning">
+            <CalcId>427</CalcId>
+            <Msg>Tájékoztatjuk, hogy "A csoportos társasági adóalany tagjainak csatlakozáshoz, kilépéshez, engedély visszavonásához kapcsolódó adatok, nyilatkozatok" menücsoportot abban az esetben töltheti ki, ha ezen adatok kitöltését a "Benyújtás indoka" menüben kiválasztotta. (Hibakód=&lt;B114&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="error">
+            <CalcId>373</CalcId>
+            <Msg>[Nyomtatvány] Az adott adószámra már töltött ki rovatot! (Hibakód=&lt;1076958/B101&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="error">
+            <CalcId>375</CalcId>
+            <Msg>Tájékoztatjuk, hogy az adott adószám korábban már feltüntette. Kérjük vizsgálja felül a kitöltést. (Hibakód=&lt;B106&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="error">
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="5" msgLevel="warning">
+            <CalcId>323</CalcId>
+            <Msg>[28. pótlap] A lap akkor töltheti ki, ha a főlapon jelölte a 28. pótlap beadását. (Hibakód=&lt;323/(Hibakód=&lt;m006&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="warning">
+            <CalcId>421</CalcId>
+            <Msg>Tájékoztatjuk, hogy a jogutód(ok) adatait abbban az esetben tudja kitölteni, ha a jogelőd valamennyi adatát megadta. (Hibakód=&lt;B060&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="error">
+            <CalcId>307</CalcId>
+            <Msg>Képviselő Adószáma CDV hibás. (Hibakód=&lt;B026&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="error">
+            <CalcId>382</CalcId>
+            <Msg>Tájékoztatjuk, hogy a  "Csoporttagok képviseletét vállalom"  és a "Csoporttagok képviseletét a továbbiakban nem vállalom"  mezők közül csak az egyik lehet kitöltött. (Hibakód=&lt;B089&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="error">
+            <CalcId>394</CalcId>
+            <Msg>Tájékoztatjuk, hogy a "Csoporttagok képviseletét vállalom" valamint a Főlap 5. rovat a "Csoporttagok képviseletét a továbbiakban nem vállalom"  mezők  közül csak az egyik lehet kitöltött. (Hibakód=&lt;B110&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="error">
+            <CalcId>311</CalcId>
+            <Msg>Tájékoztatjuk, hogy az új képviselő adószáma hibás, kérjüj vizsgálja felül a kitöltést. (Hibakód=&lt;B028&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="error">
+            <CalcId>404</CalcId>
+            <Msg>"Új kérelem" jelölése esetén nem tölthetőek ki az új csoportképviselőre vonatkozó adatok. (Hibakód=&lt;B048&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>230</CalcId>
+            <Msg>Tájékoztatjuk, hogy  "Csoportképviselő személyében bekövetkezett változás" jelölése esetén a "A csoporttagok képviseletét vállalom" jelölése is szükséges. (Hibakód=&lt;B071&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="error">
+            <CalcId>386</CalcId>
+            <Msg>Tájékoztatjuk, hogy mindkét menüben kitöltött a csoporttagok képviseletét vállalom mező. Kérjük vizsgálja felül a kitöltést. (Hibakód=&lt;B102&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="error">
+            <CalcId>419</CalcId>
+            <Msg>Tájákoztatjuk, hogy kizárólag a korábbi csoportképviselő törlése azaz képviselő változás esetén vállalhatja a tagok képviseletét. (Hibakód=&lt;B072&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="error">
+            <CalcId>423</CalcId>
+            <Msg>Tájékoztatjuk, hogy új kérelem jelölése esetén új képviselő kijelölése nem lehetséges. (Hibakód=&lt;B096&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="error">
+            <CalcId>407</CalcId>
+            <Msg>A csoportképviselő személyében bekövetkezett változás jelölése esetén a "A csoporttagok által kijelölt képviselő adatai", a "A csoportttagok által kijelölt új csoportképviselő adatai" és a "A csoportképviselő személyében bekövetkezett változás időpontja" kötelezően kitöltendő menü. (Hibakód=&lt;B054&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="error">
+            <CalcId>367</CalcId>
+            <CalcId>369</CalcId>
+            <CalcId>369</CalcId>
+            <CalcId>369</CalcId>
+            <CalcId>369</CalcId>
+            <CalcId>369</CalcId>
+            <CalcId>369</CalcId>
+            <Msg>Tájékoztatjuk, hogy a jogutódlás hatályának dátuma rovatban 2020. január 1. előtti dátum nem adható meg. (Hibakód=&lt;B075&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="error">
+            <CalcId>225</CalcId>
+            <Msg>Tájékoztatjuk, hogy a képviselő személyében bekövetkezett változás jelölése esetén a csoportazonosító szám, a csoporttagok által kijelölt csoportképviselő, valamint a az új csoportképviselő adatai kötelezően kitöltendő mezők. (Hibakód=&lt;B094&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="error">
+            <CalcId>383</CalcId>
+            <Msg>Tájékoztatjuk, hogy az "új pénzforgalmi számlaszám bejelentése" jelölése esetén "A csoportos társasági adóalany pénzforgalmi számlaszáma" mező teljes (24 kódkocka) kitöltése kötelező. (Hibakód=&lt;B104&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="error">
+            <CalcId>342</CalcId>
+            <Msg>Kérjük, a pénzintézet nevét is töltse ki! (Hibakód=&lt;B112&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="error">
+            <CalcId>420</CalcId>
+            <Msg>Tájékoztatjuk, hogy új kérelem jelölése esetén a "A csoporttagok által kijelölt csoportképviselő adatai", a " Kérem a csoportos társasági adóalany engedélyezését és a csoportazonosító szám megállapítását", a benyújtással kapcsolatos meghatalmazás, valamint a csoport pénzforgalmi számlaszámára vonatkozó menüket szíveskedjen kitölteni. (Hibakód=&lt;B052&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="error">
+            <CalcId>409</CalcId>
+            <Msg>Új pénzforgalmi számlaszám bejelentése jelölése esetén a "Csoportazonosító szám", A csoporttagok által kijelölt csoportképviselő adatai", a 8. rovat "U" jelölése, a "A csoportos társasági adóalany pénzforgalmi számlaszáma", a "Számlát vezető pénzintézet neve", "Új pénzforgalmi számlaszám alkalmazásának kezdő időpontja" menük kötelezően kitöltendők.  (Hibakód=&lt;B056&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="error">
+            <CalcId>381</CalcId>
+            <Msg>Tájékoztatjuk, hogy "Új pénzforgalmi számlaszám bejelentése" jelölése esetén "A csoportos társasági adóalany pénzforgalmi számlaszáma", "A számlát vezető pénzintézet neve", és az "Új pénzforgalmi számlaszám alkalmazásának kezdő dátuma" mezők kötelezően kitöltendőek. (Hibakód=&lt;B100&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="error">
+            <CalcId>397</CalcId>
+            <Msg>Tájékoztatjuk, hogy "Új kérelem" jelölése esetén a Főlap 8. rovat "Új pénzforgalmi számlaszám alkalmazásának kezdő dátum" kötelezően kitöltendő. (Hibakód=&lt;B113&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="error">
+            <CalcId>395</CalcId>
+            <Msg>Tájékoztatjuk, hogy új kérelem kérelem jelölése esetén csak U lehet a menü tartalma. (Hibakód=&lt;B063&gt;)</Msg>
+        </Message>
+        <Message id="26" msgLevel="error">
+            <CalcId>388</CalcId>
+            <Msg>"Társaságiadó-fizetési kötelezettségemnek devizában kívánok eleget tenni a bejelentést követő üzleti évem első napjától (újonnan alakul csoport esetén a csoport megalakulásától) menü jelölése esetén a "Devizában fizetéssel kapcsolatos bejelentés" kódkocka jelölése is kötelező.  (Hibakód=&lt;B088&gt;)</Msg>
+        </Message>
+        <Message id="27" msgLevel="error">
+            <CalcId>389</CalcId>
+            <Msg>Tájékoztatjuk, hogy amennyiben a "Társaságiadó-fizetési kötelezettségemnek devizában kívánok eleget tenni a bejelentést követő üzleti évem első napjától" (újonnan alakul csoport esetén a csoport megalakulásától) mező kitöltött, akkor a "Devizában fizetéssel kapcsolatos bejelentés" kódkockát is jelölni szükséges (Hibakód=&lt;B108&gt;)</Msg>
+        </Message>
+        <Message id="28" msgLevel="error">
+            <CalcId>414</CalcId>
+            <Msg>Tájékoztatjuk, hogy "A TAO fiz.kötelezettségemnek devizában kívánok eleget tenni a bejelentést követő üzleti évem első napjától" menüben Igen/Nem/üres értéktől eltérő érték szerepel. Kérjük vizsgálja felül a kitöltést. (Hibakód=&lt;B065&gt;)</Msg>
+        </Message>
+        <Message id="29" msgLevel="error">
+            <CalcId>424</CalcId>
+            <Msg>A "Devizában fizetéssel kapcsolatos bejelentés" kódkocka jelölése esetén a "Társaságiadó-fizetési kötelezettségemnek devizában kívánok eleget tenni a bejelentést követő üzleti évem első napjától (újonnan alakul csoport esetén a csoport megalakulásától)" menüben I=igen vagy N=nem jelölés választása kötelező.  (Hibakód=&lt;B087&gt;)</Msg>
+        </Message>
+        <Message id="30" msgLevel="error">
+            <CalcId>408</CalcId>
+            <Msg>Devizában fizetéssel kapcsolatos bejelentés jelölése esetén a "Társaságiadó-fizetési kötelezettségemnek devizában kívánok eleget tenni a bejelnést követő üzleti évem első napjától", és a "Választott devizanem" kötelezően kitöltendő menü. (Hibakód=&lt;B055&gt;)</Msg>
+        </Message>
+        <Message id="31" msgLevel="error">
+            <CalcId>390</CalcId>
+            <Msg>Tájékoztatjuk, hogy amennyiben a "Társaságiadó-fizetési kötelezettségemnek devizában kívánok eleget tenni a bejelentést követő üzleti évem első napjától (újonnan alakul csoport esetén a csoport megalakulásától)" mezőjében I=igen jelölt, abban az esetben a Választott devizanem (EUR/USD) is kötelezően kitöltendő. (Hibakód=&lt;B097&gt;)</Msg>
+        </Message>
+        <Message id="32" msgLevel="error">
+            <CalcId>391</CalcId>
+            <Msg>Tájékoztatjuk, hogy a "Választott devizanem" mező akkor kitölthető, ha a "Társaságiadó-fizetési kötelezettségemnek devizában kívánok eleget tenni a bejelentést követő üzleti évem első napjától (újonnan alakul csoport esetén a csoport megalakulásától)" mezőben "igen"-t jelölt. (Hibakód=&lt;B098&gt;)</Msg>
+        </Message>
+        <Message id="33" msgLevel="error">
+            <CalcId>413</CalcId>
+            <Msg>Tájékoztatjuk, hogy a "Választott devizanem" menüben EUR/USD/üres érték szerepelhet! (Hibakód=&lt;B064&gt;)</Msg>
+        </Message>
+        <Message id="34" msgLevel="warning">
+            <CalcId>392</CalcId>
+            <Msg>A Tao-fizetési kötelezettség devizában történő teljesítésével összefüggő nyilatkozat esetén a választás a bejelentést követő üzleti év első napjától választható és annak egészére érvényes. (Hibakód=&lt;B099&gt;)</Msg>
+        </Message>
+        <Message id="35" msgLevel="error">
+            <CalcId>345</CalcId>
+            <Msg>Kérjük a jogutódlással érintett csoporttag valamennyi adatát töltse ki. (Hibakód=&lt;1076979/B044&gt;)</Msg>
+        </Message>
+        <Message id="36" msgLevel="error">
+            <CalcId>354</CalcId>
+            <Msg>A beírt adószám helytelen. Kérjük vizsgálja felül a kitöltést. (Hibakód=&lt;B045&gt;)</Msg>
+        </Message>
+        <Message id="37" msgLevel="error">
+            <CalcId>384</CalcId>
+            <Msg>"Jogutódok száma" mezőben feltüntetett adat eltér a benyújtott 28. pótlapok számától. (Hibakód=&lt;1077050/B085&gt;)</Msg>
+        </Message>
+        <Message id="38" msgLevel="error">
+            <CalcId>346</CalcId>
+            <Msg>Az engedélyező határozat visszavonásának jelölése esetén a csoportazonosító szám kitöltése kötelező. (Hibakód=&lt;B043&gt;)</Msg>
+        </Message>
+        <Message id="39" msgLevel="error">
+            <CalcId>402</CalcId>
+            <Msg>Csoport azonosító száma CDV hibás. (Hibakód=&lt;B022&gt;)</Msg>
+        </Message>
+        <Message id="40" msgLevel="error">
+            <CalcId>304</CalcId>
+            <Msg>Tájékoztatjuk, hogy a feltüntetett csoportazonosító szám hibás. A csoportazonosító szám 11 karakter hosszú, a kilencedik karakter 6 lehet, az első három számjegye pedig 171 lehet. (Hibakód=&lt;B093&gt;)</Msg>
+        </Message>
+        <Message id="41" msgLevel="error">
+            <CalcId>406</CalcId>
+            <Msg>Csoportképviselő változás bejelentése esetén kérjük töltse ki a csoportazonosító számot is. (Hibakód=&lt;B053&gt;)</Msg>
+        </Message>
+        <Message id="42" msgLevel="error">
+            <CalcId>341</CalcId>
+            <Msg>Tájákoztatjuk, hogy Új kérelem" jelölés esetén nem jelölhető a "Csoportképviselő személyében bekövetkezett változás" kódkockája. (Hibakód=&lt;B111&gt;)</Msg>
+        </Message>
+        <Message id="43" msgLevel="error">
+            <CalcId>220</CalcId>
+            <Msg>Kérjük, hogy a csoportazonosító számot működő TAO csoport esetén szíveskedjen kitölteni. Ha új kérelem benyújtását jelölte, abban az esetben a nem szükséges kitölteni a mezőt, a hivatal generál csoportazonosító számot.  (Hibakód=&lt;B041&gt;)</Msg>
+        </Message>
+        <Message id="44" msgLevel="error">
+            <CalcId>368</CalcId>
+            <Msg>Ha "A csoportos társasági adóalany tagjainak csatlakozáshoz, kilépéshez, engedély visszavonásához kapcsolódó adatok, nyilatkozatok" mezőt jelölte, abban az esetben a csoportazonosító szám kitöltése is kötelező. (Hibakód=&lt;B092&gt;)</Msg>
+        </Message>
+        <Message id="45" msgLevel="error">
+            <CalcId>363</CalcId>
+            <Msg>Kérjük, hogy a "Benyújtás indoka" menücsoport esetén legalább egy mezőt jelölni szíveskedjen. (Hibakód=&lt;B051&gt;)</Msg>
+        </Message>
+        <Message id="46" msgLevel="error">
+            <CalcId>418</CalcId>
+            <Msg>Tájékoztatjuk, hogy csoportképviselő személyében bekövetkezett változás jelölése esetén csak T lehet a mező tartalma. (Hibakód=&lt;B070&gt;)</Msg>
+        </Message>
+        <Message id="47" msgLevel="error">
+            <CalcId>400</CalcId>
+            <Msg>Tájékoztatjuk, hogy a meghatalmazott neve akkor tölthető ki, illetve a felhatalmazás csak akkor jelölhető, ha "Új kérelem" jelölt. (Hibakód=&lt;B091&gt;)</Msg>
+        </Message>
+        <Message id="48" msgLevel="warning">
+            <CalcId>410</CalcId>
+            <Msg>A könnyebb kapcsolatfelvétel érdekében kérjük szíveskedjen kitölteni az ügyintéző nevét és telefonszámát. (Hibakód=&lt;B057&gt;)</Msg>
+        </Message>
+        <Message id="49" msgLevel="error">
+            <CalcId>339</CalcId>
+            <Msg>Ha az A1 lap teljesen kitöltött, akkor lehet újabb lapot kitölteni. (Hibakód=&lt;1077039/B077&gt;)</Msg>
+        </Message>
+        <Message id="50" msgLevel="error">
+            <CalcId>338</CalcId>
+            <CalcId>338</CalcId>
+            <CalcId>338</CalcId>
+            <CalcId>338</CalcId>
+            <CalcId>338</CalcId>
+            <CalcId>338</CalcId>
+            <Msg>A "Jogutódlással érintett csoporttag adatai" menücsoport esetén nem lehet üres sor. (Hibakód=&lt;B081&gt;)</Msg>
+        </Message>
+        <Message id="51" msgLevel="error">
+            <CalcId>353</CalcId>
+            <CalcId>353</CalcId>
+            <CalcId>353</CalcId>
+            <CalcId>353</CalcId>
+            <CalcId>353</CalcId>
+            <CalcId>353</CalcId>
+            <Msg>Tájékoztatjuk, hogy a megadott adószám hibás. Kérjük vizsgálja felül a kitöltést. (Hibakód=&lt;B082&gt;)</Msg>
+        </Message>
+        <Message id="52" msgLevel="error">
+            <CalcId>340</CalcId>
+            <CalcId>340</CalcId>
+            <CalcId>340</CalcId>
+            <CalcId>340</CalcId>
+            <CalcId>340</CalcId>
+            <CalcId>340</CalcId>
+            <Msg>Ha sorban egy adat kitöltött, akkor a sor összes adata kitöltendő! (Hibakód=&lt;B083&gt;)</Msg>
+        </Message>
+        <Message id="53" msgLevel="error">
+            <CalcId>422</CalcId>
+            <Msg>Kérjük a jogutód(ok) valamennyi adatát szíveskedjen megadni. (Hibakód=&lt;B062&gt;)</Msg>
+        </Message>
+        <Message id="54" msgLevel="error">
+            <CalcId>316</CalcId>
+            <Msg>Tájékoztatjuk, hogy a feltüntetett csoportazonosító számok eltérnek egymástól. Kérjük vizsgálja felül a kitöltést. (Hibakód=&lt;B042&gt;)</Msg>
+        </Message>
+        <Message id="55" msgLevel="error">
+            <CalcId>371</CalcId>
+            <Msg>A 28. pótlap nem kitöltött. Kérjük, töltse ki, vagy törölje a lapot. (Hibakód=&lt;1077051/B095&gt;)</Msg>
+        </Message>
+        <Message id="56" msgLevel="warning">
+            <CalcId>333</CalcId>
+            <Msg>Mellékletként csatolni kell valamennyi csoporttag egybehangzó hozzájárulását a tag kilépéséhez. (Hibakód=&lt;B080&gt;)</Msg>
+        </Message>
+        <Message id="57" msgLevel="error">
+            <CalcId>378</CalcId>
+            <Msg>Tájékoztatjuk, hogy egyidejűleg több kódkocka nem tölthető ki. Kérjük egy jelölést tegyen! (Hibakód=&lt;B079&gt;)</Msg>
+        </Message>
+        <Message id="58" msgLevel="error">
+            <CalcId>385</CalcId>
+            <Msg>Tájékoztatjuk, hogy amennyiben működő csoporthoz jogutódként csatlakozni kíván (a működő társasági adóalanyhoz jogutódként csatlakozom kódkocka kitöltött), akkor adja meg a jogutódlással érintett csoporttag adatait, valamint az a jogutód(ok) adatait. (Hibakód=&lt;1076940/B068&gt;)</Msg>
+        </Message>
+        <Message id="59" msgLevel="error">
+            <CalcId>426</CalcId>
+            <Msg>Ha a jogutódlással érintett csoporttag adatai kitöltötte, jelölni szükséges azt is, hogy a jogutód kéri a csoporthoz történő csatlakozás engedélyezését. (Hibakód=&lt;B086&gt;)</Msg>
+        </Message>
+        <Message id="60" msgLevel="error">
+            <CalcId>412</CalcId>
+            <Msg>Kérjük a jogutódlással érintett csoporttag valamennyi adatát (név, adószám, jogutódok száma) adja meg. (Hibakód=&lt;1076939/B059&gt;)</Msg>
+        </Message>
+        <Message id="61" msgLevel="error">
+            <CalcId>417</CalcId>
+            <Msg>Ha a "Jogutódlással érintett csoporttag adatai" valamelyike kitöltött, abban az esetbens jelölje a jogutódként történő csatlakozási igényét is. (Hibakód=&lt;B069&gt;)</Msg>
+        </Message>
+        <Message id="62" msgLevel="error">
+            <CalcId>399</CalcId>
+            <Msg>Tájékoztatjuk, hogy a Kilépés oka és kilépés ideje csak akkor jelölhető, ha a "Kérem a csoportos társasági adóalanyból történő kilépés engedélyezését" jelölt. (Hibakód=&lt;B090&gt;)</Msg>
+        </Message>
+        <Message id="63" msgLevel="error">
+            <CalcId>416</CalcId>
+            <Msg>Tájékoztatjuk, hogy a "Kérem a csoportos társasági adóalanyból történő kilépés" engedélyezését" jelölése esetén a "Kilépés oka" és "Kilépés időpontja" is kötelezően kitöltendők. (Hibakód=&lt;B067&gt;)</Msg>
+        </Message>
+        <Message id="64" msgLevel="error">
+            <CalcId>405</CalcId>
+            <Msg>A megfelelő helyen kérjük adja meg a csoporttag(ok) adatait. (Hibakód=&lt;B049&gt;)</Msg>
+        </Message>
+        <Message id="65" msgLevel="error">
+            <CalcId>366</CalcId>
+            <Msg>Tájékoztatjuk, hogy a megadott adószám helytelen, kérjük korrigálja. (Hibakód=&lt;B050&gt;)</Msg>
+        </Message>
+        <Message id="66" msgLevel="error">
+            <CalcId>415</CalcId>
+            <Msg>Kérjük, hogy a a csoportos társasági adóalany tagjainak adataihoz, nyilatkozataihoz, csatlakozáshoz, kilépéshez, engedély visszavonásához jelölése esetén a Csoportazonosító szám" menüt is töltse ki és adja meg az érintett csoporttag adatait is. (Hibakód=&lt;B066&gt;)</Msg>
+        </Message>
+        <Message id="67" msgLevel="error">
+            <CalcId>335</CalcId>
+            <Msg>Tájékoztatjuk,  hogy "Új kérelem" jelölése esetén a "Csoporttag adatai"  minden rovata kötelezően kitölthető mező. (Hibakód=&lt;B078&gt;)</Msg>
+        </Message>
+        <Message id="68" msgLevel="error">
+            <CalcId>425</CalcId>
+            <Msg>A megfelelő helyen kérjük adja meg a csatlakozó csoporttag adatait. (Hibakód=&lt;B076&gt;)</Msg>
+        </Message>
+        <Message id="69" msgLevel="error">
+            <CalcId>411</CalcId>
+            <Msg>Tájékoztatjuk, hogy amennyiben a csoportos társasági adóalany létrehozását engedélyező határozat visszavonását kéri, kérjük jelölje az engedély visszavonásának okát is.A csoporttagoknak egyenként hozzá kell járulniuk a csoportos adóalany megszüntetéséhez. (Hibakód=&lt;B058&gt;)</Msg>
+        </Message>
+        <Message id="70" msgLevel="error">
+            <CalcId>302</CalcId>
+            <Msg>A1 lap - a lapok számának összesítése. (Hibakód=&lt;1077025/B084&gt;)</Msg>
+        </Message>
+        <Message id="71" msgLevel="error">
+            <CalcId>303</CalcId>
+            <Msg>. (Hibakód=&lt;1077041/B109&gt;)</Msg>
+        </Message>
+        <Message id="72" msgLevel="error">
+            <CalcId>361</CalcId>
+            <Msg>A kitöltött jogutódok száma és a. "Jogutódok száma" mezőben feltüntetett értékek eltérőek.  (Hibakód=&lt;1077024/B061&gt;)</Msg>
+        </Message>
+        <Message id="73" msgLevel="error">
+            <CalcId>370</CalcId>
+            <Msg>A kitöltött rovatok száma nem egyezik meg a főlap jogutódok száma mezőben lévő számmal. (Hibakód=&lt;1077007/B107&gt;)</Msg>
+        </Message>
+        <Message id="74" msgLevel="error">
+            <CalcId>100005</CalcId>
+            <Msg>A mező kötelezően kitöltendő! (Hibakód=&lt;m001&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120004</SearchFieldGroupId>
+        <SearchFieldGroupId>120005</SearchFieldGroupId>
+        <SearchFieldGroupId>120006</SearchFieldGroupId>
+        <SearchFieldGroupId>120008</SearchFieldGroupId>
+        <SearchFieldGroupId>120009</SearchFieldGroupId>
+        <SearchFieldGroupId>120010</SearchFieldGroupId>
+        <SearchFieldGroupId>120011</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120014</SearchFieldGroupId>
+        <SearchFieldGroupId>120015</SearchFieldGroupId>
+        <SearchFieldGroupId>120017</SearchFieldGroupId>
+        <SearchFieldGroupId>120017</SearchFieldGroupId>
+        <SearchFieldGroupId>120017</SearchFieldGroupId>
+        <SearchFieldGroupId>120017</SearchFieldGroupId>
+        <SearchFieldGroupId>120017</SearchFieldGroupId>
+        <SearchFieldGroupId>120017</SearchFieldGroupId>
+        <SearchFieldGroupId>120024</SearchFieldGroupId>
+        <ValuesList id="654477065" index="1">
+            <List>U=Új kérelem és csoportazonosító szám megállapítását kérem</List>
+            <List>T=a korábbi csoportképviselő törlését kérem</List>
+            <Value>U</Value>
+            <Value>T</Value>
+        </ValuesList>
+        <ValuesList id="-1922415054" index="2">
+            <List>1=társasági csoportképviselő kérelme</List>
+            <List>2=társasági csoportképviselő a képviseletet a továbbiakban nem vállalja</List>
+            <List>3=a csoportban részt vevő tagok száma kettő alá csökken</List>
+            <List>4=a csoportban résztvevő valamennyi csoporttag jogutód nélkül megszűnik</List>
+            <Value>1</Value>
+            <Value>2</Value>
+            <Value>3</Value>
+            <Value>4</Value>
+        </ValuesList>
+        <ValuesList id="2720" index="3">
+            <List>U</List>
+            <Value>U</Value>
+        </ValuesList>
+        <ValuesList id="1087488711" index="4">
+            <List>I=igen</List>
+            <List>N=nem</List>
+            <Value>I</Value>
+            <Value>N</Value>
+        </ValuesList>
+        <ValuesList id="1315269906" index="5">
+            <List>EUR=euró</List>
+            <List>USD=amerikai dollár</List>
+            <Value>EUR</Value>
+            <Value>USD</Value>
+        </ValuesList>
+        <ValuesList id="-430482384" index="6">
+            <List>1=75%-os többségi befolyás hiánya</List>
+            <List>2=a csoport szintjén egységes mérlegforduló naptól történő eltérés</List>
+            <List>3=a csoporttag végelszámolás, felszámolás vagy kényszertörlési eljárás hatálya alá kerül</List>
+            <List>4=a beszámoló, a könyvviteli zárlat összeállítása nem az összes csoporttagnak megfelelően egységesen vagy a számviteli törvény III. Fejezete, vagy az IFRS-ek szerint történik</List>
+            <List>5=Önkéntes kilépés</List>
+            <Value>1</Value>
+            <Value>2</Value>
+            <Value>3</Value>
+            <Value>4</Value>
+            <Value>5</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
